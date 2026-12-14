@@ -1,168 +1,179 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f4eee8">
-<title>هدية فلورا | Flora Accessories</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كود خصم فلورا</title>
+<meta name="claude:search" content="صفحة تعرض كارت كود خصم لمتجر فلورا أكسسوارز على شكل تذكرة فاخرة باللون الأخضر الزمردي والذهبي. فيها زر لنسخ الكود وزر لفتح المتجر، وانيميشن لمعان ذهبي على الكارت. اسمها كمان كوبون أو قسيمة خصم.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Tajawal:wght@400;500;700&display=swap">
 <style>
 :root{
-  --cream:#f4eee8;
-  --paper:#fffaf5;
-  --ink:#30352d;
-  --muted:#817b70;
-  --rose:#c98f91;
-  --rose2:#e8c9c3;
-  --green:#435344;
-  --line:#e7dcd2;
+  --bg:#F6F0E2; --ink:#12362B; --muted:#5d6f66;
+  --em1:#0E2B22; --em2:#1D4D3C; --gold:#D4AF62; --gold2:#F1DFAE; --ivory:#FBF6EA;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
-*{box-sizing:border-box}
-html,body{margin:0;padding:0;min-height:100%;background:var(--cream);color:var(--ink);font-family:'Alexandria',sans-serif;overflow-x:hidden}
-body{min-height:100vh;min-height:100dvh;position:relative}
-.shell{min-height:100vh;min-height:100dvh;max-width:1200px;margin:0 auto;padding:26px 5vw 22px;display:flex;flex-direction:column;position:relative;z-index:1}
-.top{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #ded3c9;padding-bottom:16px}
-.brand{direction:ltr;text-align:left;line-height:1;flex-shrink:0}
-.brand b{font:28px 'DM Serif Display',serif;letter-spacing:.16em;display:block}
-.brand small{display:block;font-size:8px;letter-spacing:.34em;color:#8f887d;margin-top:6px}
-.top-note{font-size:10px;color:#8b8178;text-align:left}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#08130F; --ink:#F1E6CB; --muted:#9db0a6; }
+}
+:root[data-theme="dark"]{ --bg:#08130F; --ink:#F1E6CB; --muted:#9db0a6; }
+html{ height:100%; scroll-padding-top:env(safe-area-inset-top,0px); }
+*,*::before,*::after{ box-sizing:border-box; }
+body{
+  margin:0; min-height:100%; background:var(--bg); color:var(--ink);
+  font-family:'Tajawal',Tahoma,sans-serif;
+  display:grid; place-items:center; padding:28px 18px;
+}
+.wrap{ width:100%; max-width:400px; text-align:center; }
+.brand{ font-family:'Reem Kufi',Tahoma,sans-serif; font-size:22px; letter-spacing:.04em; margin:0 0 6px; }
+.sub{ color:var(--muted); margin:0 0 26px; font-size:15px; }
 
-main{flex:1;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:5vw;padding:36px 0 28px}
-.copy{max-width:520px}
-.kicker{display:flex;align-items:center;gap:10px;color:#a46f70;font-size:11px;font-weight:600}
-.kicker:before{content:"";width:28px;height:1px;background:var(--rose);flex-shrink:0}
-h1{font-size:clamp(34px,5vw,60px);line-height:1.38;font-weight:500;margin:16px 0 12px}
-h1 em{font-style:normal;color:#b77d7d}
-.desc{color:var(--muted);font-size:13px;line-height:2;margin:0 0 26px}
-.details{display:flex;flex-wrap:wrap;gap:16px;align-items:center;color:#8c8379;font-size:10px}
-.details span{display:flex;align-items:center;gap:7px}
-.details i{width:5px;height:5px;border-radius:50%;background:#c58c8d;display:inline-block}
+.ticket{
+  position:relative; border-radius:26px; color:var(--ivory);
+  background:linear-gradient(160deg,var(--em2),var(--em1) 70%);
+  box-shadow:0 30px 60px -28px rgba(8,30,22,.65), 0 0 0 1px rgba(212,175,98,.35) inset;
+  overflow:hidden; transform-origin:50% 0;
+  animation:drop .9s cubic-bezier(.2,.9,.25,1.1) both;
+}
+.ticket::after{ /* gold foil sweep */
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(105deg,transparent 38%,rgba(241,223,174,.35) 50%,transparent 62%);
+  transform:translateX(130%); animation:sweep 1.4s .8s ease-out forwards, sweep 5s 4s ease-in-out infinite;
+}
+.top{ padding:34px 26px 26px; }
+.top small{ color:var(--gold2); font-size:15px; }
+.off{
+  font-family:'Reem Kufi',sans-serif; font-weight:700; font-size:92px; line-height:1.05; margin:6px 0 4px;
+  background:linear-gradient(180deg,var(--gold2),var(--gold) 60%,#a9822f);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.off span{ font-size:40px; }
+.top p{ margin:0; font-size:15px; color:#d9e4dd; }
 
-.stage{display:grid;place-items:center;position:relative;min-height:460px;padding:10px 0}
-.halo{position:absolute;width:min(420px,80vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#ead5cb 0,#eee0d7 48%,rgba(244,238,232,0) 72%);pointer-events:none;z-index:0}
-.flower{position:absolute;width:140px;opacity:.65;z-index:1;pointer-events:none}
-.flower.a{top:12px;right:2%;transform:rotate(18deg)}
-.flower.b{bottom:16px;left:2%;width:115px;transform:rotate(195deg);opacity:.45}
+.tear{ position:relative; height:0; border-top:2px dashed rgba(212,175,98,.55); margin:0 22px; }
+.tear::before,.tear::after{
+  content:""; position:absolute; top:-15px; width:28px; height:28px; border-radius:50%; background:var(--bg);
+  box-shadow:inset 0 0 0 1px rgba(212,175,98,.35);
+}
+.tear::before{ right:-36px; } .tear::after{ left:-36px; }
 
-.ticket{width:100%;max-width:380px;position:relative;z-index:2;background:var(--paper);padding:28px 26px 24px;box-shadow:0 20px 50px rgba(107,81,64,.12);border:1px solid #eadfd5;border-radius:4px}
-.ticket-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-bottom:14px;border-bottom:1px dashed #d9c9bc;color:#92867b;font-size:9px}
-.ticket-head b{font:17px 'DM Serif Display',serif;letter-spacing:.12em;color:#586353;direction:ltr}
-.ticket-main{text-align:center;padding:18px 0 14px}
-.gift{font-size:10px;color:#a47c75}
-.percent{font:clamp(56px,14vw,96px)/1 'DM Serif Display',serif;color:#b87d7d;direction:ltr;margin:10px 0 6px}
-.percent span{font-size:.42em;vertical-align:top;margin-left:3px}
-.sub{font-size:11px;color:#7d766c}
-.cut{height:1px;background:repeating-linear-gradient(90deg,#e4d8ce 0 5px,transparent 5px 10px);margin:15px 0 16px}
-.code-caption{font-size:10px;color:#8b8178;margin-bottom:8px;text-align:center}
-.code{direction:ltr;display:flex;justify-content:space-between;align-items:center;border:1px solid #e4d6cc;background:#f8f1eb;padding:11px 14px;gap:10px}
-.code strong{font:19px 'DM Serif Display',serif;letter-spacing:.12em;color:#424b40;word-break:break-all}
-.copy-btn{border:0;background:transparent;color:#a36e70;cursor:pointer;padding:6px;display:grid;place-items:center;border-radius:50%;flex-shrink:0}
-.copy-btn svg{width:19px;height:19px}
-.feedback{min-height:18px;margin:7px 0 12px;font-size:9px;color:#8c8177;text-align:center}
-.shop{min-height:50px;padding:10px 14px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--green);color:#fff;text-decoration:none;font-size:11px;font-weight:600;border-radius:2px}
-.shop span{font-size:16px;line-height:1}
-.fine{font-size:9px;color:#9a8e83;text-align:center;margin:12px 0 0;line-height:1.7}
+.bottom{ padding:24px 26px 28px; }
+.label{ font-size:14px; color:var(--gold2); margin:0 0 10px; }
+.code{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  border:1.5px dashed var(--gold); border-radius:14px; padding:10px 10px 10px 16px;
+  background:rgba(251,246,234,.06);
+}
+.code b{
+  font-family:'Reem Kufi',sans-serif; font-size:24px; letter-spacing:.06em; direction:ltr; color:var(--ivory);
+}
+.copy{
+  font:500 14px 'Tajawal',sans-serif; cursor:pointer; border:0; border-radius:10px; padding:9px 14px;
+  background:var(--gold2); color:var(--em1); transition:transform .15s, background .2s;
+}
+.copy:active{ transform:scale(.94); }
+.copy.done{ background:#bfe3c8; }
+.cta{
+  display:block; margin-top:16px; padding:15px; border-radius:14px; text-decoration:none;
+  font:700 17px 'Tajawal',sans-serif; color:var(--em1);
+  background:linear-gradient(180deg,var(--gold2),var(--gold));
+  box-shadow:0 10px 22px -10px rgba(212,175,98,.8);
+  transition:transform .2s, box-shadow .2s;
+}
+.cta:hover{ transform:translateY(-2px); box-shadow:0 16px 28px -12px rgba(212,175,98,.9); }
+.note{ margin:14px 0 0; font-size:13px; color:#b9cbc1; }
+a:focus-visible,button:focus-visible{ outline:3px solid #fff; outline-offset:3px; }
 
-.bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #ded3c9;padding-top:14px;color:#9a9086;font-size:9px}
-.bottom b{font:14px 'DM Serif Display',serif;letter-spacing:.12em;direction:ltr;color:#80776d}
-
-@media (max-width:760px){
-  .shell{padding:18px 16px 16px}
-  .brand b{font-size:24px}
-  .top-note{font-size:9px}
-  main{grid-template-columns:1fr;gap:18px;padding:22px 0 18px}
-  .copy{text-align:center;max-width:100%}
-  .kicker{justify-content:center}
-  h1{font-size:32px;margin:12px 0 8px}
-  .desc{font-size:12px;line-height:1.9;margin-bottom:16px}
-  .details{justify-content:center;gap:12px}
-  .stage{min-height:auto}
-  .ticket{max-width:100%;padding:22px 18px 20px}
-  .flower.a{width:90px;top:0;right:0}
-  .flower.b{width:78px;bottom:0;left:0}
-  .halo{width:min(280px,85vw)}
-  .bottom{flex-direction:column;text-align:center;gap:6px}
+.tilt{ will-change:transform; }
+.glare{ position:absolute; inset:0; pointer-events:none; background:radial-gradient(circle at var(--mx,50%) var(--my,30%),rgba(255,244,210,.24),transparent 48%); }
+@keyframes drop{ from{ opacity:0; transform:translateY(-40px) rotate(-4deg) scale(.96);} to{ opacity:1; transform:none; } }
+@keyframes sweep{ to{ transform:translateX(-130%);} }
+@media (prefers-reduced-motion:reduce){
+  .ticket,.ticket::after{ animation:none; } .ticket::after{ display:none; }
 }
 </style>
 </head>
 <body>
-<div class="shell">
-  <header class="top">
-    <div class="brand"><b>FLORA</b><small>ACCESSORIES</small></div>
-    <div class="top-note">تفاصيل صغيرة.. فرحة كبيرة ♡</div>
-  </header>
+<main class="wrap">
+  <h1 class="brand" id="brand">Flora Accessories</h1>
+  <p class="sub" id="sub">هدية مخصوصة ليكي من فلورا</p>
 
-  <main>
-    <section class="copy">
-      <div class="kicker">هدية مخصوصة ليكي من فلورا</div>
-      <h1>علشان كل حاجة<br>حلوة <em>تليق بيكي.</em></h1>
-      <p class="desc">حبينا نقدملك هدية بسيطة تعبّر عن امتناننا ليكي.<br>استخدمي كود الخصم واستمتعي بتجربتك مع فلورا.</p>
-      <div class="details">
-        <span><i></i> خصم 10% على طلبك</span>
-        <span><i></i> كود حصري ليكي</span>
+  <div class="tilt" id="tilt">
+  <section class="ticket" aria-label="كود الخصم">
+    <div class="top">
+      <small id="lead">خصم خاص على طلبك</small>
+      <div class="off" id="off">10<span>%</span></div>
+      <p id="desc">على كل المنتجات في المتجر</p>
+    </div>
+    <div class="tear" aria-hidden="true"></div>
+    <div class="bottom">
+      <p class="label">الكود</p>
+      <div class="code">
+        <b id="code">floragift10</b>
+        <button class="copy" id="copy" type="button">نسخ</button>
       </div>
-    </section>
-
-    <section class="stage" aria-label="كارت الخصم">
-      <div class="halo"></div>
-      <svg class="flower a" viewBox="0 0 180 180" fill="none" aria-hidden="true"><g stroke="#b98d83" stroke-width="1.2"><path d="M91 91C40 63 66 17 91 68C116 17 142 63 91 91C142 116 116 162 91 111C66 162 40 116 91 91Z"/><circle cx="91" cy="90" r="8"/><path d="M91 98C88 128 65 144 48 151M91 109C111 128 133 128 148 122M48 151c-7-19-19-21-27-16 4 16 13 22 27 16Zm100-29c-1-17 10-27 22-25-1 16-8 24-22 25Z"/></g></svg>
-      <svg class="flower b" viewBox="0 0 180 180" fill="none" aria-hidden="true"><g stroke="#b98d83" stroke-width="1.2"><path d="M91 91C40 63 66 17 91 68C116 17 142 63 91 91C142 116 116 162 91 111C66 162 40 116 91 91Z"/><circle cx="91" cy="90" r="8"/><path d="M91 98C88 128 65 144 48 151M91 109C111 128 133 128 148 122M48 151c-7-19-19-21-27-16 4 16 13 22 27 16Z"/></g></svg>
-
-      <article class="ticket">
-        <div class="ticket-head"><b>FLORA</b><span>هدية من قلبنا ليكي</span></div>
-        <div class="ticket-main">
-          <div class="gift">كوبون خصم خاص</div>
-          <div class="percent">10<span>%</span></div>
-          <div class="sub">خصم على إجمالي طلبك</div>
-        </div>
-        <div class="cut"></div>
-        <div class="code-caption">استخدمي الكود ده عند الطلب</div>
-        <div class="code">
-          <strong id="discount-code">floragift10</strong>
-          <button class="copy-btn" id="copy-button" type="button" aria-label="انسخي الكود" title="نسخ الكود">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
-          </button>
-        </div>
-        <p class="feedback" id="copy-status" aria-live="polite">اضغطي على علامة النسخ لنسخ الكود</p>
-        <a class="shop" href="https://floraaccessories.myeasyorders.com/" target="_blank" rel="noopener">يلا نتسوق ونستخدم الخصم <span>←</span></a>
-        <p class="fine">الكود جاهز.. مستنيكي في متجر فلورا ♡</p>
-      </article>
-    </section>
-  </main>
-
-  <footer class="bottom">
-    <span>© <span id="year"></span> Flora Accessories</span>
-    <b>MADE WITH LOVE ♡</b>
-  </footer>
-</div>
+      <a class="cta" id="cta" href="#" target="_blank" rel="noopener">استخدم الكود في المتجر</a>
+      <p class="note" id="note">اكتبي الكود عند إتمام الطلب</p>
+    </div>
+    <i class="glare"></i>
+  </section>
+  </div>
+</main>
 
 <script>
-const btn = document.getElementById('copy-button');
-const code = document.getElementById('discount-code').textContent.trim();
-const status = document.getElementById('copy-status');
-btn.addEventListener('click', async () => {
-  try {
-    if (navigator.clipboard && window.isSecureContext) {
-      await navigator.clipboard.writeText(code);
-    } else {
-      const t = document.createElement('textarea');
-      t.value = code;
-      t.style.position = 'fixed';
-      t.style.opacity = '0';
-      document.body.appendChild(t);
-      t.select();
-      if (!document.execCommand('copy')) throw new Error();
-      t.remove();
+/* ===== عدّل البيانات دي بس ===== */
+var CONFIG = {
+  code: "floragift10",
+  percent: "10",
+  desc: "على كل المنتجات في المتجر",
+  storeUrl: "https://floraaccessories.myeasyorders.com/#",
+  note: "اكتبي الكود عند إتمام الطلب"
+};
+/* =============================== */
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  $("code").textContent = CONFIG.code;
+  $("off").innerHTML = CONFIG.percent + "<span>%</span>";
+  $("desc").textContent = CONFIG.desc;
+  $("note").textContent = CONFIG.note;
+  $("cta").href = CONFIG.storeUrl;
+
+  function copy(){
+    var btn = $("copy");
+    function ok(){
+      btn.textContent = "تم النسخ ✓"; btn.classList.add("done");
+      setTimeout(function(){ btn.textContent = "نسخ"; btn.classList.remove("done"); }, 2000);
     }
-    status.textContent = '✓ تم نسخ الكود بنجاح، مستنياكي في المتجر!';
-    btn.setAttribute('aria-label', 'تم نسخ الكود');
-  } catch (e) {
-    status.textContent = 'انسخي الكود يدويًا: ' + code;
+    try{
+      navigator.clipboard.writeText(CONFIG.code).then(ok, fallback);
+    }catch(e){ fallback(); }
+    function fallback(){
+      try{
+        var t = document.createElement("textarea"); t.value = CONFIG.code;
+        document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); ok();
+      }catch(e){}
+    }
   }
-});
-document.getElementById('year').textContent = new Date().getFullYear();
+  $("copy").addEventListener("click", copy);
+  $("cta").addEventListener("click", copy);
+})();
+</script>
+<script>
+(function(){
+  var tilt=document.getElementById('tilt'), card=document.querySelector('.ticket');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var px=0,py=0,tx=0,ty=0,moved=false;
+  addEventListener('pointermove',function(e){ moved=true; px=(e.clientX/innerWidth-.5)*2; py=(e.clientY/innerHeight-.5)*2; });
+  function tiltTick(now){
+    if(!moved && !reduce){ px=Math.sin(now/1800)*.5; py=Math.cos(now/2300)*.3; }
+    tx+=(px-tx)*.08; ty+=(py-ty)*.08;
+    tilt.style.transform='perspective(900px) rotateY('+(tx*10)+'deg) rotateX('+(-ty*8)+'deg)';
+    card.style.setProperty('--mx',(50+tx*45)+'%'); card.style.setProperty('--my',(40+ty*45)+'%');
+  }
+  if(reduce){ tiltTick(0); return; }
+  function loop(now){ tiltTick(now); requestAnimationFrame(loop); }
+  requestAnimationFrame(loop);
+})();
 </script>
 </body>
 </html>
